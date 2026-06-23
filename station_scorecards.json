@@ -1,0 +1,1616 @@
+[
+  {
+    "station": "Upparpet",
+    "total_violations": 34468,
+    "approved": 15396,
+    "rejected": 4797,
+    "accuracy_pct": 76.2,
+    "coverage_hours": 21,
+    "bias_index": 2.8,
+    "total_cis": 216997.0,
+    "top_offender": "FKN00GL9771",
+    "top_offender_count": 41,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "9 AM - 10 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP044 - Sagar Theatre Junction",
+        "lat": 12.97505,
+        "lng": 77.57898,
+        "total_cis": 65873.0
+      },
+      {
+        "name": "BTP040 - Elite Junction",
+        "lat": 12.9766,
+        "lng": 77.5766,
+        "total_cis": 59644.0
+      },
+      {
+        "name": "BTP058 - Subbanna Junction",
+        "lat": 12.9788,
+        "lng": 77.57875,
+        "total_cis": 27599.0
+      }
+    ],
+    "lat": 12.97667,
+    "lng": 77.57739
+  },
+  {
+    "station": "Shivajinagar",
+    "total_violations": 28044,
+    "approved": 11021,
+    "rejected": 5660,
+    "accuracy_pct": 66.1,
+    "coverage_hours": 20,
+    "bias_index": 3.6,
+    "total_cis": 168322.0,
+    "top_offender": "FKN00GL3514",
+    "top_offender_count": 42,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP051 - Safina Plaza Junction",
+        "lat": 12.98127,
+        "lng": 77.60871,
+        "total_cis": 105829.5
+      },
+      {
+        "name": "BTP211 - Central Street Junction",
+        "lat": 12.98338,
+        "lng": 77.60346,
+        "total_cis": 36485.5
+      },
+      {
+        "name": "BTP042 - Minsk Square Junction (CTO)",
+        "lat": 12.98124,
+        "lng": 77.59853,
+        "total_cis": 7577.0
+      }
+    ],
+    "lat": 12.98214,
+    "lng": 77.60704
+  },
+  {
+    "station": "Malleshwaram",
+    "total_violations": 22200,
+    "approved": 8470,
+    "rejected": 3080,
+    "accuracy_pct": 73.3,
+    "coverage_hours": 20,
+    "bias_index": 2.8,
+    "total_cis": 101235.5,
+    "top_offender": "FKN00GL1118",
+    "top_offender_count": 28,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP001 - 10th Cross, Dr. Rajkumar Road",
+        "lat": 13.00781,
+        "lng": 77.55465,
+        "total_cis": 17584.5
+      },
+      {
+        "name": "BTP023 - Mahalaxmi Layout Entrance",
+        "lat": 13.00999,
+        "lng": 77.54995,
+        "total_cis": 8062.0
+      },
+      {
+        "name": "BTP026 - 1st Block Junction, Rajajinagar",
+        "lat": 13.00247,
+        "lng": 77.55013,
+        "total_cis": 7760.0
+      }
+    ],
+    "lat": 13.00548,
+    "lng": 77.55984
+  },
+  {
+    "station": "HAL Old Airport",
+    "total_violations": 20819,
+    "approved": 7743,
+    "rejected": 3622,
+    "accuracy_pct": 68.1,
+    "coverage_hours": 20,
+    "bias_index": 2.5,
+    "total_cis": 100444.0,
+    "top_offender": "FKN00GL14092",
+    "top_offender_count": 34,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "4 AM - 5 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.94342,
+        "lng": 77.69676,
+        "total_cis": 100444.0
+      }
+    ],
+    "lat": 12.94342,
+    "lng": 77.69676
+  },
+  {
+    "station": "City Market",
+    "total_violations": 17646,
+    "approved": 6162,
+    "rejected": 2963,
+    "accuracy_pct": 67.5,
+    "coverage_hours": 24,
+    "bias_index": 2.5,
+    "total_cis": 96217.5,
+    "top_offender": "FKN00GL13988",
+    "top_offender_count": 17,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "9 AM - 10 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP082 - KR Market Junction",
+        "lat": 12.96442,
+        "lng": 77.57712,
+        "total_cis": 49265.5
+      },
+      {
+        "name": "BTP104 - Medical College Circle",
+        "lat": 12.95956,
+        "lng": 77.5767,
+        "total_cis": 12212.0
+      },
+      {
+        "name": "BTP043 - Upparpet Junction",
+        "lat": 12.97032,
+        "lng": 77.57583,
+        "total_cis": 8208.0
+      }
+    ],
+    "lat": 12.9645,
+    "lng": 77.57713
+  },
+  {
+    "station": "Vijayanagara",
+    "total_violations": 14652,
+    "approved": 6248,
+    "rejected": 3003,
+    "accuracy_pct": 67.5,
+    "coverage_hours": 20,
+    "bias_index": 2.5,
+    "total_cis": 72130.5,
+    "top_offender": "FKN00GL0420",
+    "top_offender_count": 26,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP020 - Hosahalli Metro Station",
+        "lat": 12.97419,
+        "lng": 77.54527,
+        "total_cis": 16118.5
+      },
+      {
+        "name": "BTP016 - 5th Main Road, RPC Layout",
+        "lat": 12.96525,
+        "lng": 77.53784,
+        "total_cis": 11456.0
+      },
+      {
+        "name": "BTP027 - Modi Bridge Junction",
+        "lat": 12.99753,
+        "lng": 77.54937,
+        "total_cis": 7302.0
+      }
+    ],
+    "lat": 12.97779,
+    "lng": 77.54283
+  },
+  {
+    "station": "Rajajinagar",
+    "total_violations": 10998,
+    "approved": 4034,
+    "rejected": 1876,
+    "accuracy_pct": 68.3,
+    "coverage_hours": 19,
+    "bias_index": 2.8,
+    "total_cis": 59911.5,
+    "top_offender": "FKN00GL2906",
+    "top_offender_count": 22,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "3 AM - 4 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP027 - Modi Bridge Junction",
+        "lat": 12.99927,
+        "lng": 77.54931,
+        "total_cis": 12726.0
+      },
+      {
+        "name": "BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",
+        "lat": 12.99363,
+        "lng": 77.55374,
+        "total_cis": 7647.0
+      },
+      {
+        "name": "BTP061 - Bhashyam Circle",
+        "lat": 12.98524,
+        "lng": 77.55388,
+        "total_cis": 5237.0
+      }
+    ],
+    "lat": 12.99855,
+    "lng": 77.54861
+  },
+  {
+    "station": "Halasuru Gate",
+    "total_violations": 6294,
+    "approved": 2331,
+    "rejected": 1092,
+    "accuracy_pct": 68.1,
+    "coverage_hours": 19,
+    "bias_index": 3.1,
+    "total_cis": 41669.0,
+    "top_offender": "FKN00GL7335",
+    "top_offender_count": 12,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP080 - NR Road, SP Road Junction",
+        "lat": 12.96453,
+        "lng": 77.58341,
+        "total_cis": 20766.0
+      },
+      {
+        "name": "BTP082 - KR Market Junction",
+        "lat": 12.96484,
+        "lng": 77.57949,
+        "total_cis": 5384.0
+      },
+      {
+        "name": "BTP038 - Mysore Bank Junction",
+        "lat": 12.97221,
+        "lng": 77.58176,
+        "total_cis": 3592.0
+      }
+    ],
+    "lat": 12.96563,
+    "lng": 77.58384
+  },
+  {
+    "station": "Magadi Road",
+    "total_violations": 8558,
+    "approved": 3302,
+    "rejected": 1704,
+    "accuracy_pct": 66.0,
+    "coverage_hours": 21,
+    "bias_index": 3.3,
+    "total_cis": 40957.5,
+    "top_offender": "FKN00GL6391",
+    "top_offender_count": 18,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP070 - Cholurpalya Junction, Magadi Road",
+        "lat": 12.97348,
+        "lng": 77.55081,
+        "total_cis": 10051.0
+      },
+      {
+        "name": "BTP074 - Leprosy Hospital Junction",
+        "lat": 12.97585,
+        "lng": 77.5618,
+        "total_cis": 5891.0
+      },
+      {
+        "name": "BTP010 - Rajajinagar Entrance",
+        "lat": 12.98132,
+        "lng": 77.55971,
+        "total_cis": 3871.0
+      }
+    ],
+    "lat": 12.97491,
+    "lng": 77.55365
+  },
+  {
+    "station": "Mahadevapura",
+    "total_violations": 6187,
+    "approved": 2153,
+    "rejected": 988,
+    "accuracy_pct": 68.5,
+    "coverage_hours": 20,
+    "bias_index": 2.3,
+    "total_cis": 39425.5,
+    "top_offender": "FKN00GL40276",
+    "top_offender_count": 10,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.99351,
+        "lng": 77.69474,
+        "total_cis": 39425.5
+      }
+    ],
+    "lat": 12.99351,
+    "lng": 77.69474
+  },
+  {
+    "station": "Jeevanbheemanagar",
+    "total_violations": 6736,
+    "approved": 3104,
+    "rejected": 878,
+    "accuracy_pct": 78.0,
+    "coverage_hours": 22,
+    "bias_index": 2.6,
+    "total_cis": 34620.8,
+    "top_offender": "FKN00GL9032",
+    "top_offender_count": 16,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "7 AM - 8 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP148 - 17th Main, Doopanahalli Bus Stop",
+        "lat": 12.96366,
+        "lng": 77.64223,
+        "total_cis": 8048.5
+      },
+      {
+        "name": "BTP146 - Domlur Water Tank",
+        "lat": 12.95967,
+        "lng": 77.6417,
+        "total_cis": 82.0
+      }
+    ],
+    "lat": 12.96835,
+    "lng": 77.64702
+  },
+  {
+    "station": "Chamarajpet",
+    "total_violations": 3795,
+    "approved": 1387,
+    "rejected": 671,
+    "accuracy_pct": 67.4,
+    "coverage_hours": 21,
+    "bias_index": 2.4,
+    "total_cis": 34028.5,
+    "top_offender": "FKN00GL129258",
+    "top_offender_count": 10,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "7 AM - 8 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP083 - AS Char Street, Mysore Road",
+        "lat": 12.96703,
+        "lng": 77.57423,
+        "total_cis": 15627.0
+      },
+      {
+        "name": "BTP048 - Shanthala Junction",
+        "lat": 12.97698,
+        "lng": 77.57072,
+        "total_cis": 10814.0
+      },
+      {
+        "name": "BTP214 - 5th Main Chamrajpet  Junction",
+        "lat": 12.95803,
+        "lng": 77.56723,
+        "total_cis": 1688.0
+      }
+    ],
+    "lat": 12.97022,
+    "lng": 77.57095
+  },
+  {
+    "station": "Chikkajala",
+    "total_violations": 5834,
+    "approved": 2235,
+    "rejected": 1009,
+    "accuracy_pct": 68.9,
+    "coverage_hours": 19,
+    "bias_index": 2.1,
+    "total_cis": 32150.5,
+    "top_offender": "FKN00GL26070",
+    "top_offender_count": 9,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "4 AM - 5 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.18278,
+        "lng": 77.67107,
+        "total_cis": 32150.5
+      }
+    ],
+    "lat": 13.18278,
+    "lng": 77.67107
+  },
+  {
+    "station": "Kodigehalli",
+    "total_violations": 10916,
+    "approved": 2354,
+    "rejected": 1664,
+    "accuracy_pct": 58.6,
+    "coverage_hours": 18,
+    "bias_index": 3.4,
+    "total_cis": 29666.0,
+    "top_offender": "FKN00GL4424",
+    "top_offender_count": 55,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.0603,
+        "lng": 77.58627,
+        "total_cis": 29666.0
+      }
+    ],
+    "lat": 13.0603,
+    "lng": 77.58627
+  },
+  {
+    "station": "Jayanagara",
+    "total_violations": 3813,
+    "approved": 1592,
+    "rejected": 589,
+    "accuracy_pct": 73.0,
+    "coverage_hours": 20,
+    "bias_index": 2.7,
+    "total_cis": 28429.0,
+    "top_offender": "FKN00GL39902",
+    "top_offender_count": 11,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "8 AM - 9 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP226 - 33rd Cross, 11th Main, Jayanagar",
+        "lat": 12.92593,
+        "lng": 77.58563,
+        "total_cis": 5917.0
+      },
+      {
+        "name": "BTP189 - New Diagonal Road, Jayanagar",
+        "lat": 12.92811,
+        "lng": 77.5807,
+        "total_cis": 3341.0
+      },
+      {
+        "name": "BTP219 - Canara Bank Junction",
+        "lat": 12.93117,
+        "lng": 77.58454,
+        "total_cis": 2823.0
+      }
+    ],
+    "lat": 12.92581,
+    "lng": 77.58347
+  },
+  {
+    "station": "Byatarayanapura",
+    "total_violations": 4555,
+    "approved": 1706,
+    "rejected": 1041,
+    "accuracy_pct": 62.1,
+    "coverage_hours": 19,
+    "bias_index": 2.8,
+    "total_cis": 27838.5,
+    "top_offender": "FKN00GL11028",
+    "top_offender_count": 21,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "12 PM - 1 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP096 - Gali Anjaneya Temple",
+        "lat": 12.95259,
+        "lng": 77.54122,
+        "total_cis": 7951.0
+      },
+      {
+        "name": "BTP095 - Satellite Bus Stand, Mysore Road",
+        "lat": 12.95383,
+        "lng": 77.5434,
+        "total_cis": 5056.0
+      },
+      {
+        "name": "BTP098 - Nayandahalli Junction",
+        "lat": 12.94482,
+        "lng": 77.52768,
+        "total_cis": 3147.0
+      }
+    ],
+    "lat": 12.95265,
+    "lng": 77.53188
+  },
+  {
+    "station": "K.R. Pura",
+    "total_violations": 6546,
+    "approved": 2176,
+    "rejected": 1181,
+    "accuracy_pct": 64.8,
+    "coverage_hours": 24,
+    "bias_index": 4.0,
+    "total_cis": 25498.2,
+    "top_offender": "FKN00GL59665",
+    "top_offender_count": 12,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "12 AM - 1 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.01059,
+        "lng": 77.69773,
+        "total_cis": 25498.2
+      }
+    ],
+    "lat": 13.01059,
+    "lng": 77.69773
+  },
+  {
+    "station": "High ground",
+    "total_violations": 4951,
+    "approved": 2544,
+    "rejected": 812,
+    "accuracy_pct": 75.8,
+    "coverage_hours": 17,
+    "bias_index": 2.7,
+    "total_cis": 21830.0,
+    "top_offender": "FKN00GL22956",
+    "top_offender_count": 23,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "4 AM - 5 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP032 - Windsor Circle",
+        "lat": 12.99262,
+        "lng": 77.58871,
+        "total_cis": 8028.0
+      },
+      {
+        "name": "BTP054 - Shivananda Circle",
+        "lat": 12.98567,
+        "lng": 77.57932,
+        "total_cis": 4686.0
+      },
+      {
+        "name": "BTP058 - Subbanna Junction",
+        "lat": 12.98205,
+        "lng": 77.57747,
+        "total_cis": 3169.0
+      }
+    ],
+    "lat": 12.99016,
+    "lng": 77.5874
+  },
+  {
+    "station": "Cubbon Park",
+    "total_violations": 3255,
+    "approved": 1376,
+    "rejected": 457,
+    "accuracy_pct": 75.1,
+    "coverage_hours": 18,
+    "bias_index": 2.1,
+    "total_cis": 20026.0,
+    "top_offender": "FKN00GL1887",
+    "top_offender_count": 8,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP063 - Siddalingaiah Circle",
+        "lat": 12.97158,
+        "lng": 77.59701,
+        "total_cis": 7324.0
+      },
+      {
+        "name": "BTP041 - Gopal Gowda Circle",
+        "lat": 12.9773,
+        "lng": 77.59027,
+        "total_cis": 2005.0
+      },
+      {
+        "name": "BTP099 - Cash Pharmacy, Residency Road",
+        "lat": 12.97058,
+        "lng": 77.59924,
+        "total_cis": 1315.0
+      }
+    ],
+    "lat": 12.9753,
+    "lng": 77.59593
+  },
+  {
+    "station": "Banaswadi",
+    "total_violations": 3759,
+    "approved": 1313,
+    "rejected": 569,
+    "accuracy_pct": 69.8,
+    "coverage_hours": 19,
+    "bias_index": 2.0,
+    "total_cis": 19399.2,
+    "top_offender": "FKN00GL9159",
+    "top_offender_count": 16,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "7 AM - 8 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.99925,
+        "lng": 77.66277,
+        "total_cis": 19399.2
+      }
+    ],
+    "lat": 12.99925,
+    "lng": 77.66277
+  },
+  {
+    "station": "Basavanagudi",
+    "total_violations": 3604,
+    "approved": 1376,
+    "rejected": 453,
+    "accuracy_pct": 75.2,
+    "coverage_hours": 15,
+    "bias_index": 1.8,
+    "total_cis": 17555.0,
+    "top_offender": "FKN00GL72851",
+    "top_offender_count": 13,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP108 - Tagore Park Junction",
+        "lat": 12.9439,
+        "lng": 77.57143,
+        "total_cis": 9059.0
+      },
+      {
+        "name": "BTP215 - Vanivillas Junction",
+        "lat": 12.94587,
+        "lng": 77.57026,
+        "total_cis": 2573.0
+      },
+      {
+        "name": "BTP109 - Dewan Madhava Rao Junction",
+        "lat": 12.94086,
+        "lng": 77.57243,
+        "total_cis": 1444.0
+      }
+    ],
+    "lat": 12.94318,
+    "lng": 77.57112
+  },
+  {
+    "station": "Bellandur",
+    "total_violations": 4964,
+    "approved": 1925,
+    "rejected": 853,
+    "accuracy_pct": 69.3,
+    "coverage_hours": 18,
+    "bias_index": 2.4,
+    "total_cis": 17175.0,
+    "top_offender": "FKN00GL23454",
+    "top_offender_count": 8,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "4 AM - 5 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.91813,
+        "lng": 77.67914,
+        "total_cis": 17175.0
+      }
+    ],
+    "lat": 12.91813,
+    "lng": 77.67914
+  },
+  {
+    "station": "Halasur",
+    "total_violations": 4011,
+    "approved": 1793,
+    "rejected": 614,
+    "accuracy_pct": 74.5,
+    "coverage_hours": 19,
+    "bias_index": 4.4,
+    "total_cis": 17074.5,
+    "top_offender": "FKN00GL12905",
+    "top_offender_count": 19,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "4 AM - 5 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP145 - Sri Hatti Maramma Circle, Domluru",
+        "lat": 12.96128,
+        "lng": 77.63621,
+        "total_cis": 1032.0
+      },
+      {
+        "name": "BTP146 - Domlur Water Tank",
+        "lat": 12.96055,
+        "lng": 77.63866,
+        "total_cis": 1011.0
+      },
+      {
+        "name": "BTP143 - ASC Junction",
+        "lat": 12.9695,
+        "lng": 77.61975,
+        "total_cis": 177.0
+      }
+    ],
+    "lat": 12.9729,
+    "lng": 77.62119
+  },
+  {
+    "station": "Wilson Garden",
+    "total_violations": 3108,
+    "approved": 1104,
+    "rejected": 298,
+    "accuracy_pct": 78.7,
+    "coverage_hours": 20,
+    "bias_index": 2.3,
+    "total_cis": 16939.5,
+    "top_offender": "FKN00GL57811",
+    "top_offender_count": 9,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "8 AM - 9 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP123 - 10th Cross, Wilson Garden",
+        "lat": 12.94603,
+        "lng": 77.59606,
+        "total_cis": 3085.0
+      },
+      {
+        "name": "BTP192 - Urvashi Theater",
+        "lat": 12.95666,
+        "lng": 77.58613,
+        "total_cis": 2861.0
+      },
+      {
+        "name": "BTP186 - 9th Cross, 4th Main, Jayanagar",
+        "lat": 12.93946,
+        "lng": 77.58386,
+        "total_cis": 1776.0
+      }
+    ],
+    "lat": 12.94686,
+    "lng": 77.58899
+  },
+  {
+    "station": "Adugodi",
+    "total_violations": 3332,
+    "approved": 1095,
+    "rejected": 396,
+    "accuracy_pct": 73.4,
+    "coverage_hours": 20,
+    "bias_index": 2.3,
+    "total_cis": 16571.8,
+    "top_offender": "FKN00GL13366",
+    "top_offender_count": 11,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP135 - UCO Bank Junction",
+        "lat": 12.93562,
+        "lng": 77.61498,
+        "total_cis": 7973.0
+      },
+      {
+        "name": "BTP140 - Madiwala Check Post",
+        "lat": 12.93359,
+        "lng": 77.61552,
+        "total_cis": 1230.0
+      },
+      {
+        "name": "BTP133 - Adugodi Junction",
+        "lat": 12.94185,
+        "lng": 77.60861,
+        "total_cis": 614.0
+      }
+    ],
+    "lat": 12.93497,
+    "lng": 77.62082
+  },
+  {
+    "station": "Mico Layout",
+    "total_violations": 2588,
+    "approved": 1197,
+    "rejected": 357,
+    "accuracy_pct": 77.0,
+    "coverage_hours": 16,
+    "bias_index": 2.5,
+    "total_cis": 16467.5,
+    "top_offender": "FKN00GL4211",
+    "top_offender_count": 15,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP136 - Hosur-Tavarkere Road Junction",
+        "lat": 12.93397,
+        "lng": 77.60808,
+        "total_cis": 3013.0
+      },
+      {
+        "name": "BTP126 - Dairy Circle",
+        "lat": 12.9364,
+        "lng": 77.6026,
+        "total_cis": 2601.0
+      },
+      {
+        "name": "BTP130 - GD Mara Junction",
+        "lat": 12.9082,
+        "lng": 77.60099,
+        "total_cis": 2558.0
+      }
+    ],
+    "lat": 12.92105,
+    "lng": 77.60585
+  },
+  {
+    "station": "Electronic City",
+    "total_violations": 4333,
+    "approved": 1235,
+    "rejected": 738,
+    "accuracy_pct": 62.6,
+    "coverage_hours": 18,
+    "bias_index": 3.9,
+    "total_cis": 15583.0,
+    "top_offender": "FKN00GL0049",
+    "top_offender_count": 17,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "12 PM - 1 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.84875,
+        "lng": 77.6563,
+        "total_cis": 15583.0
+      }
+    ],
+    "lat": 12.84875,
+    "lng": 77.6563
+  },
+  {
+    "station": "HSR Layout",
+    "total_violations": 5018,
+    "approved": 1921,
+    "rejected": 1069,
+    "accuracy_pct": 64.2,
+    "coverage_hours": 19,
+    "bias_index": 3.0,
+    "total_cis": 14679.5,
+    "top_offender": "FKN00GL11021",
+    "top_offender_count": 10,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.90935,
+        "lng": 77.63666,
+        "total_cis": 14679.5
+      }
+    ],
+    "lat": 12.90935,
+    "lng": 77.63666
+  },
+  {
+    "station": "Sheshadripuram",
+    "total_violations": 3090,
+    "approved": 1260,
+    "rejected": 446,
+    "accuracy_pct": 73.9,
+    "coverage_hours": 16,
+    "bias_index": 2.3,
+    "total_cis": 14229.0,
+    "top_offender": "FKN00GL5016",
+    "top_offender_count": 13,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP032 - Windsor Circle",
+        "lat": 12.99664,
+        "lng": 77.58416,
+        "total_cis": 4114.0
+      },
+      {
+        "name": "BTP054 - Shivananda Circle",
+        "lat": 12.98843,
+        "lng": 77.57719,
+        "total_cis": 1361.0
+      },
+      {
+        "name": "BTP057 - Anand Rao Junction",
+        "lat": 12.98118,
+        "lng": 77.57282,
+        "total_cis": 963.0
+      }
+    ],
+    "lat": 12.99106,
+    "lng": 77.57299
+  },
+  {
+    "station": "Whitefield",
+    "total_violations": 2303,
+    "approved": 720,
+    "rejected": 400,
+    "accuracy_pct": 64.3,
+    "coverage_hours": 20,
+    "bias_index": 2.8,
+    "total_cis": 13906.8,
+    "top_offender": "FKN00GL75024",
+    "top_offender_count": 8,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.95755,
+        "lng": 77.73144,
+        "total_cis": 13906.8
+      }
+    ],
+    "lat": 12.95755,
+    "lng": 77.73144
+  },
+  {
+    "station": "Ashok Nagar",
+    "total_violations": 3524,
+    "approved": 1695,
+    "rejected": 592,
+    "accuracy_pct": 74.1,
+    "coverage_hours": 18,
+    "bias_index": 3.7,
+    "total_cis": 13293.5,
+    "top_offender": "FKN00GL68222",
+    "top_offender_count": 12,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "4 AM - 5 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP172 - Nanjappa Circle",
+        "lat": 12.9617,
+        "lng": 77.59949,
+        "total_cis": 2834.0
+      },
+      {
+        "name": "BTP099 - Cash Pharmacy, Residency Road",
+        "lat": 12.9677,
+        "lng": 77.60134,
+        "total_cis": 1500.0
+      },
+      {
+        "name": "BTP100 - Richmond Circle",
+        "lat": 12.96276,
+        "lng": 77.59831,
+        "total_cis": 1017.0
+      }
+    ],
+    "lat": 12.96541,
+    "lng": 77.60452
+  },
+  {
+    "station": "Pulikeshinagar(F.Town)",
+    "total_violations": 4136,
+    "approved": 1583,
+    "rejected": 847,
+    "accuracy_pct": 65.1,
+    "coverage_hours": 20,
+    "bias_index": 3.6,
+    "total_cis": 11032.2,
+    "top_offender": "FKN00GL43461",
+    "top_offender_count": 8,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "3 AM - 4 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.99572,
+        "lng": 77.61365,
+        "total_cis": 11032.2
+      }
+    ],
+    "lat": 12.99572,
+    "lng": 77.61365
+  },
+  {
+    "station": "Yeshwanthpura",
+    "total_violations": 2587,
+    "approved": 1126,
+    "rejected": 420,
+    "accuracy_pct": 72.8,
+    "coverage_hours": 19,
+    "bias_index": 2.1,
+    "total_cis": 10667.5,
+    "top_offender": "FKN00GL79363",
+    "top_offender_count": 9,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.02697,
+        "lng": 77.54635,
+        "total_cis": 10667.5
+      }
+    ],
+    "lat": 13.02697,
+    "lng": 77.54635
+  },
+  {
+    "station": "Madiwala",
+    "total_violations": 1563,
+    "approved": 492,
+    "rejected": 311,
+    "accuracy_pct": 61.3,
+    "coverage_hours": 21,
+    "bias_index": 2.5,
+    "total_cis": 9918.5,
+    "top_offender": "FKN00GL15642",
+    "top_offender_count": 16,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "1 AM - 2 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP137 - Madiwala Traffic PS Junction",
+        "lat": 12.92333,
+        "lng": 77.61987,
+        "total_cis": 4801.0
+      },
+      {
+        "name": "BTP140 - Madiwala Check Post",
+        "lat": 12.93091,
+        "lng": 77.61109,
+        "total_cis": 695.0
+      },
+      {
+        "name": "BTP138 - Sarjapur Road Check Post",
+        "lat": 12.92664,
+        "lng": 77.6167,
+        "total_cis": 501.0
+      }
+    ],
+    "lat": 12.91798,
+    "lng": 77.62248
+  },
+  {
+    "station": "V.V.Puram (C.Pet)",
+    "total_violations": 1556,
+    "approved": 431,
+    "rejected": 165,
+    "accuracy_pct": 72.3,
+    "coverage_hours": 20,
+    "bias_index": 1.7,
+    "total_cis": 8720.0,
+    "top_offender": "FKN00GL50810",
+    "top_offender_count": 5,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "10 AM - 11 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP082 - KR Market Junction",
+        "lat": 12.9639,
+        "lng": 77.57634,
+        "total_cis": 3233.0
+      },
+      {
+        "name": "BTP105 - Shivasankara Circle",
+        "lat": 12.9569,
+        "lng": 77.57417,
+        "total_cis": 992.0
+      },
+      {
+        "name": "BTP106 - VV Puram College",
+        "lat": 12.95286,
+        "lng": 77.57449,
+        "total_cis": 879.0
+      }
+    ],
+    "lat": 12.95891,
+    "lng": 77.57491
+  },
+  {
+    "station": "J.P. Nagar",
+    "total_violations": 1637,
+    "approved": 648,
+    "rejected": 333,
+    "accuracy_pct": 66.1,
+    "coverage_hours": 19,
+    "bias_index": 2.6,
+    "total_cis": 8676.5,
+    "top_offender": "FKN00GL5178",
+    "top_offender_count": 8,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "3 AM - 4 AM",
+    "top_junctions_data": [
+      {
+        "name": "BTP197 - 9th Cross, 24th Main, JP Nagar",
+        "lat": 12.91155,
+        "lng": 77.58599,
+        "total_cis": 1969.0
+      },
+      {
+        "name": "BTP221 - 15th Cross, 24th Main, JP Nagar",
+        "lat": 12.90502,
+        "lng": 77.58619,
+        "total_cis": 1308.0
+      },
+      {
+        "name": "BTP177 - Aurobindo Circle, ORR",
+        "lat": 12.91513,
+        "lng": 77.58578,
+        "total_cis": 894.0
+      }
+    ],
+    "lat": 12.90467,
+    "lng": 77.58773
+  },
+  {
+    "station": "Hebbala",
+    "total_violations": 3209,
+    "approved": 1028,
+    "rejected": 365,
+    "accuracy_pct": 73.8,
+    "coverage_hours": 18,
+    "bias_index": 2.2,
+    "total_cis": 7785.5,
+    "top_offender": "FKN00GL40079",
+    "top_offender_count": 13,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "4 AM - 5 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.03906,
+        "lng": 77.59004,
+        "total_cis": 7785.5
+      }
+    ],
+    "lat": 13.03906,
+    "lng": 77.59004
+  },
+  {
+    "station": "Hulimavu",
+    "total_violations": 2395,
+    "approved": 750,
+    "rejected": 328,
+    "accuracy_pct": 69.6,
+    "coverage_hours": 16,
+    "bias_index": 4.4,
+    "total_cis": 6922.5,
+    "top_offender": "FKN00GL16746",
+    "top_offender_count": 17,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "2 AM - 3 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.88244,
+        "lng": 77.6263,
+        "total_cis": 6922.5
+      }
+    ],
+    "lat": 12.88244,
+    "lng": 77.6263
+  },
+  {
+    "station": "Yelahanka",
+    "total_violations": 2440,
+    "approved": 1159,
+    "rejected": 496,
+    "accuracy_pct": 70.0,
+    "coverage_hours": 15,
+    "bias_index": 2.8,
+    "total_cis": 6273.5,
+    "top_offender": "FKN00GL12620",
+    "top_offender_count": 7,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "2 AM - 3 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.10076,
+        "lng": 77.59625,
+        "total_cis": 6273.5
+      }
+    ],
+    "lat": 13.10076,
+    "lng": 77.59625
+  },
+  {
+    "station": "Sadashivanagar",
+    "total_violations": 1445,
+    "approved": 498,
+    "rejected": 179,
+    "accuracy_pct": 73.6,
+    "coverage_hours": 17,
+    "bias_index": 3.0,
+    "total_cis": 5982.5,
+    "top_offender": "FKN00GL25956",
+    "top_offender_count": 7,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP030 - Mekhri Circle",
+        "lat": 13.01147,
+        "lng": 77.58356,
+        "total_cis": 620.0
+      }
+    ],
+    "lat": 13.02061,
+    "lng": 77.5756
+  },
+  {
+    "station": "R.T. Nagar",
+    "total_violations": 1736,
+    "approved": 927,
+    "rejected": 356,
+    "accuracy_pct": 72.3,
+    "coverage_hours": 17,
+    "bias_index": 2.1,
+    "total_cis": 5450.0,
+    "top_offender": "FKN00GL159302",
+    "top_offender_count": 5,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP030 - Mekhri Circle",
+        "lat": 13.01841,
+        "lng": 77.58489,
+        "total_cis": 252.0
+      }
+    ],
+    "lat": 13.01753,
+    "lng": 77.59137
+  },
+  {
+    "station": "Kamakshipalya",
+    "total_violations": 1431,
+    "approved": 632,
+    "rejected": 238,
+    "accuracy_pct": 72.6,
+    "coverage_hours": 17,
+    "bias_index": 3.4,
+    "total_cis": 5286.0,
+    "top_offender": "FKN00GL19266",
+    "top_offender_count": 5,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP208 - Havanur Circle",
+        "lat": 12.98704,
+        "lng": 77.53726,
+        "total_cis": 1830.0
+      }
+    ],
+    "lat": 12.98975,
+    "lng": 77.51095
+  },
+  {
+    "station": "Banashankari",
+    "total_violations": 1202,
+    "approved": 524,
+    "rejected": 180,
+    "accuracy_pct": 74.4,
+    "coverage_hours": 16,
+    "bias_index": 2.7,
+    "total_cis": 5124.5,
+    "top_offender": "FKN00GL14755",
+    "top_offender_count": 11,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP155 - Katriguppe Junction",
+        "lat": 12.9267,
+        "lng": 77.55074,
+        "total_cis": 1802.0
+      },
+      {
+        "name": "BTP115 - Sahasra Hospital, Jayanagar",
+        "lat": 12.91728,
+        "lng": 77.57343,
+        "total_cis": 575.0
+      },
+      {
+        "name": "BTP113 - 27th Cross, Pai Vista, KR Road",
+        "lat": 12.91755,
+        "lng": 77.57311,
+        "total_cis": 502.0
+      }
+    ],
+    "lat": 12.92699,
+    "lng": 77.55413
+  },
+  {
+    "station": "K.S. Layout",
+    "total_violations": 828,
+    "approved": 341,
+    "rejected": 120,
+    "accuracy_pct": 74.0,
+    "coverage_hours": 17,
+    "bias_index": 3.3,
+    "total_cis": 4632.5,
+    "top_offender": "FKN00GL147031",
+    "top_offender_count": 3,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "12 PM - 1 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP117 - 9th Cross, Kanakapura Road",
+        "lat": 12.91353,
+        "lng": 77.57296,
+        "total_cis": 311.0
+      },
+      {
+        "name": "BTP159 - JP Nagar Metro, ORR",
+        "lat": 12.90735,
+        "lng": 77.57166,
+        "total_cis": 301.0
+      },
+      {
+        "name": "BTP115 - Sahasra Hospital, Jayanagar",
+        "lat": 12.91682,
+        "lng": 77.57344,
+        "total_cis": 143.0
+      }
+    ],
+    "lat": 12.9059,
+    "lng": 77.55562
+  },
+  {
+    "station": "Peenya",
+    "total_violations": 974,
+    "approved": 360,
+    "rejected": 229,
+    "accuracy_pct": 61.1,
+    "coverage_hours": 18,
+    "bias_index": 3.1,
+    "total_cis": 4572.2,
+    "top_offender": "FKN00GL1085",
+    "top_offender_count": 4,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.03711,
+        "lng": 77.51195,
+        "total_cis": 4572.2
+      }
+    ],
+    "lat": 13.03711,
+    "lng": 77.51195
+  },
+  {
+    "station": "Jnanabharathi",
+    "total_violations": 1063,
+    "approved": 587,
+    "rejected": 160,
+    "accuracy_pct": 78.6,
+    "coverage_hours": 17,
+    "bias_index": 3.6,
+    "total_cis": 4501.0,
+    "top_offender": "FKN00GL3411",
+    "top_offender_count": 7,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.96194,
+        "lng": 77.5081,
+        "total_cis": 4501.0
+      }
+    ],
+    "lat": 12.96194,
+    "lng": 77.5081
+  },
+  {
+    "station": "Jalahalli",
+    "total_violations": 1160,
+    "approved": 426,
+    "rejected": 211,
+    "accuracy_pct": 66.9,
+    "coverage_hours": 18,
+    "bias_index": 3.3,
+    "total_cis": 4040.0,
+    "top_offender": "FKN00GL3832",
+    "top_offender_count": 19,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.05236,
+        "lng": 77.54029,
+        "total_cis": 4040.0
+      }
+    ],
+    "lat": 13.05236,
+    "lng": 77.54029
+  },
+  {
+    "station": "Devanahalli Airport",
+    "total_violations": 940,
+    "approved": 313,
+    "rejected": 163,
+    "accuracy_pct": 65.8,
+    "coverage_hours": 18,
+    "bias_index": 3.2,
+    "total_cis": 3261.0,
+    "top_offender": "FKN00GL35591",
+    "top_offender_count": 4,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "4 AM - 5 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.19934,
+        "lng": 77.68776,
+        "total_cis": 3261.0
+      }
+    ],
+    "lat": 13.19934,
+    "lng": 77.68776
+  },
+  {
+    "station": "Hennuru",
+    "total_violations": 892,
+    "approved": 300,
+    "rejected": 149,
+    "accuracy_pct": 66.8,
+    "coverage_hours": 18,
+    "bias_index": 2.2,
+    "total_cis": 3193.5,
+    "top_offender": "FKN00GL22299",
+    "top_offender_count": 9,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "1 PM - 2 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.05801,
+        "lng": 77.63714,
+        "total_cis": 3193.5
+      }
+    ],
+    "lat": 13.05801,
+    "lng": 77.63714
+  },
+  {
+    "station": "Thalagattapura",
+    "total_violations": 870,
+    "approved": 389,
+    "rejected": 118,
+    "accuracy_pct": 76.7,
+    "coverage_hours": 16,
+    "bias_index": 4.2,
+    "total_cis": 3187.5,
+    "top_offender": "FKN00GL8108",
+    "top_offender_count": 5,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.8787,
+        "lng": 77.55362,
+        "total_cis": 3187.5
+      }
+    ],
+    "lat": 12.8787,
+    "lng": 77.55362
+  },
+  {
+    "station": "Chikkabanavara",
+    "total_violations": 785,
+    "approved": 299,
+    "rejected": 173,
+    "accuracy_pct": 63.3,
+    "coverage_hours": 17,
+    "bias_index": 2.9,
+    "total_cis": 3155.0,
+    "top_offender": "FKN00GL44264",
+    "top_offender_count": 4,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.05106,
+        "lng": 77.50425,
+        "total_cis": 3155.0
+      }
+    ],
+    "lat": 13.05106,
+    "lng": 77.50425
+  },
+  {
+    "station": "K.G. Halli",
+    "total_violations": 892,
+    "approved": 299,
+    "rejected": 214,
+    "accuracy_pct": 58.3,
+    "coverage_hours": 17,
+    "bias_index": 3.7,
+    "total_cis": 3095.2,
+    "top_offender": "FKN00GL3880",
+    "top_offender_count": 9,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "3 AM - 4 AM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 13.02946,
+        "lng": 77.62246,
+        "total_cis": 3095.2
+      }
+    ],
+    "lat": 13.02946,
+    "lng": 77.62246
+  },
+  {
+    "station": "Kengeri",
+    "total_violations": 464,
+    "approved": 230,
+    "rejected": 69,
+    "accuracy_pct": 76.9,
+    "coverage_hours": 16,
+    "bias_index": 3.7,
+    "total_cis": 2281.0,
+    "top_offender": "FKN00GL0829",
+    "top_offender_count": 4,
+    "top_violation_tag": "NO PARKING",
+    "peak_hour_interval": "11 AM - 12 PM",
+    "top_junctions_data": [
+      {
+        "name": "No Junction",
+        "lat": 12.92015,
+        "lng": 77.49858,
+        "total_cis": 2281.0
+      }
+    ],
+    "lat": 12.92015,
+    "lng": 77.49858
+  },
+  {
+    "station": "No Police Station",
+    "total_violations": 339,
+    "approved": 90,
+    "rejected": 58,
+    "accuracy_pct": 60.8,
+    "coverage_hours": 16,
+    "bias_index": 2.8,
+    "total_cis": 1852.5,
+    "top_offender": "FKN00GL14333",
+    "top_offender_count": 4,
+    "top_violation_tag": "WRONG PARKING",
+    "peak_hour_interval": "12 PM - 1 PM",
+    "top_junctions_data": [
+      {
+        "name": "BTP016 - 5th Main Road, RPC Layout",
+        "lat": 12.96491,
+        "lng": 77.53888,
+        "total_cis": 40.0
+      },
+      {
+        "name": "BTP057 - Anand Rao Junction",
+        "lat": 12.9791,
+        "lng": 77.57509,
+        "total_cis": 28.0
+      },
+      {
+        "name": "BTP022 - Marenahalli Junction, Vijayanagar",
+        "lat": 12.96897,
+        "lng": 77.53706,
+        "total_cis": 16.0
+      }
+    ],
+    "lat": 13.01257,
+    "lng": 77.53906
+  }
+]

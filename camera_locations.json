@@ -1,0 +1,302 @@
+[
+  {
+    "camera_id": "STRAT_CAM_1",
+    "latitude": 13.04565,
+    "longitude": 77.51188,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_2",
+    "latitude": 12.97602,
+    "longitude": 77.63114,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_3",
+    "latitude": 13.18588,
+    "longitude": 77.68101,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_4",
+    "latitude": 12.93612,
+    "longitude": 77.6938,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_5",
+    "latitude": 12.88927,
+    "longitude": 77.63988,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_6",
+    "latitude": 13.09773,
+    "longitude": 77.59269,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_7",
+    "latitude": 13.01448,
+    "longitude": 77.55473,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_8",
+    "latitude": 13.00445,
+    "longitude": 77.69429,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_9",
+    "latitude": 12.91008,
+    "longitude": 77.54727,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_10",
+    "latitude": 13.03282,
+    "longitude": 77.57044,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_11",
+    "latitude": 12.91835,
+    "longitude": 77.6068,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_12",
+    "latitude": 12.96277,
+    "longitude": 77.51364,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_13",
+    "latitude": 12.84222,
+    "longitude": 77.64663,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_14",
+    "latitude": 13.03386,
+    "longitude": 77.62618,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_15",
+    "latitude": 13.04214,
+    "longitude": 77.74711,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_16",
+    "latitude": 13.12576,
+    "longitude": 77.62235,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_17",
+    "latitude": 12.99679,
+    "longitude": 77.60988,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_18",
+    "latitude": 12.99346,
+    "longitude": 77.65884,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_19",
+    "latitude": 12.97788,
+    "longitude": 77.70528,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_20",
+    "latitude": 13.03194,
+    "longitude": 77.58898,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_21",
+    "latitude": 12.87864,
+    "longitude": 77.59731,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_22",
+    "latitude": 12.9967,
+    "longitude": 77.57287,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_23",
+    "latitude": 12.95519,
+    "longitude": 77.70877,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_24",
+    "latitude": 12.87156,
+    "longitude": 77.65404,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_25",
+    "latitude": 13.06514,
+    "longitude": 77.58938,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_26",
+    "latitude": 12.9054,
+    "longitude": 77.67998,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_27",
+    "latitude": 12.95645,
+    "longitude": 77.74166,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_28",
+    "latitude": 13.19037,
+    "longitude": 77.64543,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_29",
+    "latitude": 12.91066,
+    "longitude": 77.63459,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_30",
+    "latitude": 12.9193,
+    "longitude": 77.49047,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_31",
+    "latitude": 12.99884,
+    "longitude": 77.5253,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_32",
+    "latitude": 13.05679,
+    "longitude": 77.54631,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_33",
+    "latitude": 12.97544,
+    "longitude": 77.61304,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_34",
+    "latitude": 12.89801,
+    "longitude": 77.72185,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_35",
+    "latitude": 12.95463,
+    "longitude": 77.56063,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_36",
+    "latitude": 12.83135,
+    "longitude": 77.68265,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_37",
+    "latitude": 13.06798,
+    "longitude": 77.63935,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_38",
+    "latitude": 12.87334,
+    "longitude": 77.54037,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_39",
+    "latitude": 12.99461,
+    "longitude": 77.49656,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_40",
+    "latitude": 13.02549,
+    "longitude": 77.53576,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_41",
+    "latitude": 12.93656,
+    "longitude": 77.59498,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_42",
+    "latitude": 12.9675,
+    "longitude": 77.64975,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_43",
+    "latitude": 12.99054,
+    "longitude": 77.73999,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_44",
+    "latitude": 13.24634,
+    "longitude": 77.71262,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_45",
+    "latitude": 12.9396,
+    "longitude": 77.52325,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_46",
+    "latitude": 12.89055,
+    "longitude": 77.5671,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_47",
+    "latitude": 12.93229,
+    "longitude": 77.62514,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_48",
+    "latitude": 12.99851,
+    "longitude": 77.67191,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_49",
+    "latitude": 12.92611,
+    "longitude": 77.67793,
+    "reason": "High-impact mid-block blind spot"
+  },
+  {
+    "camera_id": "STRAT_CAM_50",
+    "latitude": 13.05787,
+    "longitude": 77.47235,
+    "reason": "High-impact mid-block blind spot"
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "vehicle_number": "FKN00GL4424",
+    "police_station": "Kodigehalli",
+    "violation_count": 55,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 122.0,
+    "lat": 13.07115,
+    "lng": 77.58802
+  },
+  {
+    "vehicle_number": "FKN00GL3514",
+    "police_station": "Shivajinagar",
+    "violation_count": 42,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 294.0,
+    "lat": 12.98126,
+    "lng": 77.61021
+  },
+  {
+    "vehicle_number": "FKN00GL9771",
+    "police_station": "Upparpet",
+    "violation_count": 41,
+    "vehicle_type": "CAR",
+    "top_location": "BTP058 - Subbanna Junction",
+    "total_cis_impact": 200.0,
+    "lat": 12.97904,
+    "lng": 77.57785
+  },
+  {
+    "vehicle_number": "FKN00GL17863",
+    "police_station": "Upparpet",
+    "violation_count": 40,
+    "vehicle_type": "CAR",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 416.0,
+    "lat": 12.97653,
+    "lng": 77.57742
+  },
+  {
+    "vehicle_number": "FKN00GL14092",
+    "police_station": "HAL Old Airport",
+    "violation_count": 34,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 64.0,
+    "lat": 12.93357,
+    "lng": 77.69102
+  },
+  {
+    "vehicle_number": "FKN00GL15265",
+    "police_station": "Upparpet",
+    "violation_count": 34,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 138.0,
+    "lat": 12.97731,
+    "lng": 77.5764
+  },
+  {
+    "vehicle_number": "FKN00GL19337",
+    "police_station": "Shivajinagar",
+    "violation_count": 30,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 156.0,
+    "lat": 12.98122,
+    "lng": 77.60942
+  },
+  {
+    "vehicle_number": "FKN00GL1875",
+    "police_station": "Shivajinagar",
+    "violation_count": 30,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 146.0,
+    "lat": 12.97964,
+    "lng": 77.60714
+  },
+  {
+    "vehicle_number": "FKN00GL9852",
+    "police_station": "Shivajinagar",
+    "violation_count": 29,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 189.0,
+    "lat": 12.98213,
+    "lng": 77.61048
+  },
+  {
+    "vehicle_number": "FKN00GL15753",
+    "police_station": "Shivajinagar",
+    "violation_count": 28,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 234.0,
+    "lat": 12.9811,
+    "lng": 77.61016
+  },
+  {
+    "vehicle_number": "FKN00GL1175",
+    "police_station": "Upparpet",
+    "violation_count": 28,
+    "vehicle_type": "CAR",
+    "top_location": "BTP058 - Subbanna Junction",
+    "total_cis_impact": 204.0,
+    "lat": 12.97901,
+    "lng": 77.58077
+  },
+  {
+    "vehicle_number": "FKN00GL1118",
+    "police_station": "Malleshwaram",
+    "violation_count": 28,
+    "vehicle_type": "CAR",
+    "top_location": "BTP026 - 1st Block Junction, Rajajinagar",
+    "total_cis_impact": 224.0,
+    "lat": 13.00117,
+    "lng": 77.55039
+  },
+  {
+    "vehicle_number": "FKN00GL8564",
+    "police_station": "Shivajinagar",
+    "violation_count": 27,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 116.0,
+    "lat": 12.98092,
+    "lng": 77.60767
+  },
+  {
+    "vehicle_number": "FKN00GL8041",
+    "police_station": "Kodigehalli",
+    "violation_count": 27,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 50.0,
+    "lat": 13.071,
+    "lng": 77.58799
+  },
+  {
+    "vehicle_number": "FKN00GL24601",
+    "police_station": "Upparpet",
+    "violation_count": 26,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 98.0,
+    "lat": 12.97716,
+    "lng": 77.57643
+  },
+  {
+    "vehicle_number": "FKN00GL0420",
+    "police_station": "Vijayanagara",
+    "violation_count": 26,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP020 - Hosahalli Metro Station",
+    "total_cis_impact": 114.0,
+    "lat": 12.97445,
+    "lng": 77.5455
+  },
+  {
+    "vehicle_number": "FKN00GL20818",
+    "police_station": "Upparpet",
+    "violation_count": 26,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 106.0,
+    "lat": 12.97722,
+    "lng": 77.57648
+  },
+  {
+    "vehicle_number": "FKN00GL8361",
+    "police_station": "Upparpet",
+    "violation_count": 26,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 122.0,
+    "lat": 12.97602,
+    "lng": 77.57742
+  },
+  {
+    "vehicle_number": "FKN00GL1498",
+    "police_station": "Kodigehalli",
+    "violation_count": 25,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "No Junction",
+    "total_cis_impact": 43.0,
+    "lat": 13.04758,
+    "lng": 77.57626
+  },
+  {
+    "vehicle_number": "FKN00GL32387",
+    "police_station": "Upparpet",
+    "violation_count": 25,
+    "vehicle_type": "CAR",
+    "top_location": "BTP058 - Subbanna Junction",
+    "total_cis_impact": 188.0,
+    "lat": 12.97908,
+    "lng": 77.57813
+  },
+  {
+    "vehicle_number": "FKN00GL25480",
+    "police_station": "Upparpet",
+    "violation_count": 25,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 85.0,
+    "lat": 12.97757,
+    "lng": 77.57714
+  },
+  {
+    "vehicle_number": "FKN00GL7963",
+    "police_station": "Kodigehalli",
+    "violation_count": 24,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 59.5,
+    "lat": 13.07105,
+    "lng": 77.58794
+  },
+  {
+    "vehicle_number": "FKN00GL2445",
+    "police_station": "HAL Old Airport",
+    "violation_count": 24,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "No Junction",
+    "total_cis_impact": 63.0,
+    "lat": 12.93422,
+    "lng": 77.69069
+  },
+  {
+    "vehicle_number": "FKN00GL2692",
+    "police_station": "Vijayanagara",
+    "violation_count": 24,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP020 - Hosahalli Metro Station",
+    "total_cis_impact": 96.0,
+    "lat": 12.9745,
+    "lng": 77.54519
+  },
+  {
+    "vehicle_number": "FKN00GL0635",
+    "police_station": "HAL Old Airport",
+    "violation_count": 24,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 62.0,
+    "lat": 12.93372,
+    "lng": 77.69081
+  },
+  {
+    "vehicle_number": "FKN00GL2819",
+    "police_station": "Shivajinagar",
+    "violation_count": 24,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 88.0,
+    "lat": 12.98117,
+    "lng": 77.59846
+  },
+  {
+    "vehicle_number": "FKN00GL0333",
+    "police_station": "Shivajinagar",
+    "violation_count": 23,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 114.0,
+    "lat": 12.98103,
+    "lng": 77.60761
+  },
+  {
+    "vehicle_number": "FKN00GL2817",
+    "police_station": "Shivajinagar",
+    "violation_count": 23,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 128.0,
+    "lat": 12.98195,
+    "lng": 77.60644
+  },
+  {
+    "vehicle_number": "FKN00GL6355",
+    "police_station": "Shivajinagar",
+    "violation_count": 23,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 92.0,
+    "lat": 12.98109,
+    "lng": 77.59843
+  },
+  {
+    "vehicle_number": "FKN00GL21720",
+    "police_station": "Shivajinagar",
+    "violation_count": 23,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 148.5,
+    "lat": 12.98124,
+    "lng": 77.61016
+  },
+  {
+    "vehicle_number": "FKN00GL22956",
+    "police_station": "High ground",
+    "violation_count": 23,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP032 - Windsor Circle",
+    "total_cis_impact": 46.0,
+    "lat": 12.99146,
+    "lng": 77.58857
+  },
+  {
+    "vehicle_number": "FKN00GL0395",
+    "police_station": "Upparpet",
+    "violation_count": 23,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP044 - Sagar Theatre Junction",
+    "total_cis_impact": 84.0,
+    "lat": 12.97285,
+    "lng": 77.57905
+  },
+  {
+    "vehicle_number": "FKN00GL6443",
+    "police_station": "Kodigehalli",
+    "violation_count": 23,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "No Junction",
+    "total_cis_impact": 43.0,
+    "lat": 13.0709,
+    "lng": 77.58794
+  },
+  {
+    "vehicle_number": "FKN00GL9526",
+    "police_station": "Shivajinagar",
+    "violation_count": 22,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 76.0,
+    "lat": 12.98112,
+    "lng": 77.59842
+  },
+  {
+    "vehicle_number": "FKN00GL35922",
+    "police_station": "Shivajinagar",
+    "violation_count": 22,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 186.0,
+    "lat": 12.98104,
+    "lng": 77.61029
+  },
+  {
+    "vehicle_number": "FKN00GL17388",
+    "police_station": "High ground",
+    "violation_count": 22,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP032 - Windsor Circle",
+    "total_cis_impact": 70.0,
+    "lat": 12.99136,
+    "lng": 77.58855
+  },
+  {
+    "vehicle_number": "FKN00GL5362",
+    "police_station": "HAL Old Airport",
+    "violation_count": 22,
+    "vehicle_type": "CAR",
+    "top_location": "No Junction",
+    "total_cis_impact": 99.0,
+    "lat": 12.95653,
+    "lng": 77.70068
+  },
+  {
+    "vehicle_number": "FKN00GL13920",
+    "police_station": "Shivajinagar",
+    "violation_count": 22,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 100.0,
+    "lat": 12.98187,
+    "lng": 77.6096
+  },
+  {
+    "vehicle_number": "FKN00GL18629",
+    "police_station": "Kodigehalli",
+    "violation_count": 22,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 50.5,
+    "lat": 13.071,
+    "lng": 77.58794
+  },
+  {
+    "vehicle_number": "FKN00GL2906",
+    "police_station": "Rajajinagar",
+    "violation_count": 22,
+    "vehicle_type": "CAR",
+    "top_location": "BTP170 - Dr. Bheem Rao Palace, Chord Road",
+    "total_cis_impact": 276.0,
+    "lat": 12.98985,
+    "lng": 77.55066
+  },
+  {
+    "vehicle_number": "FKN00GL2850",
+    "police_station": "Vijayanagara",
+    "violation_count": 22,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP020 - Hosahalli Metro Station",
+    "total_cis_impact": 76.0,
+    "lat": 12.97447,
+    "lng": 77.54499
+  },
+  {
+    "vehicle_number": "FKN00GL4303",
+    "police_station": "HAL Old Airport",
+    "violation_count": 22,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 52.0,
+    "lat": 12.93368,
+    "lng": 77.69102
+  },
+  {
+    "vehicle_number": "FKN00GL9334",
+    "police_station": "Shivajinagar",
+    "violation_count": 22,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 78.0,
+    "lat": 12.98123,
+    "lng": 77.59847
+  },
+  {
+    "vehicle_number": "FKN00GL6310",
+    "police_station": "Shivajinagar",
+    "violation_count": 22,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 92.0,
+    "lat": 12.98115,
+    "lng": 77.60768
+  },
+  {
+    "vehicle_number": "FKN00GL104980",
+    "police_station": "Shivajinagar",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 96.0,
+    "lat": 12.98123,
+    "lng": 77.59845
+  },
+  {
+    "vehicle_number": "FKN00GL22258",
+    "police_station": "Shivajinagar",
+    "violation_count": 21,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "No Junction",
+    "total_cis_impact": 73.5,
+    "lat": 12.98207,
+    "lng": 77.61057
+  },
+  {
+    "vehicle_number": "FKN00GL6006",
+    "police_station": "Upparpet",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 104.0,
+    "lat": 12.97725,
+    "lng": 77.57647
+  },
+  {
+    "vehicle_number": "FKN00GL3743",
+    "police_station": "Shivajinagar",
+    "violation_count": 21,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 147.0,
+    "lat": 12.98156,
+    "lng": 77.60915
+  },
+  {
+    "vehicle_number": "FKN00GL23079",
+    "police_station": "Rajajinagar",
+    "violation_count": 21,
+    "vehicle_type": "CAR",
+    "top_location": "BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",
+    "total_cis_impact": 86.0,
+    "lat": 12.99251,
+    "lng": 77.55266
+  },
+  {
+    "vehicle_number": "FKN00GL22063",
+    "police_station": "Kodigehalli",
+    "violation_count": 21,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "No Junction",
+    "total_cis_impact": 40.0,
+    "lat": 13.07101,
+    "lng": 77.58781
+  },
+  {
+    "vehicle_number": "FKN00GL14399",
+    "police_station": "Shivajinagar",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 83.0,
+    "lat": 12.98117,
+    "lng": 77.59847
+  },
+  {
+    "vehicle_number": "FKN00GL11475",
+    "police_station": "Upparpet",
+    "violation_count": 21,
+    "vehicle_type": "CAR",
+    "top_location": "BTP058 - Subbanna Junction",
+    "total_cis_impact": 112.0,
+    "lat": 12.97905,
+    "lng": 77.57916
+  },
+  {
+    "vehicle_number": "FKN00GL0636",
+    "police_station": "HAL Old Airport",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 53.0,
+    "lat": 12.93372,
+    "lng": 77.6908
+  },
+  {
+    "vehicle_number": "FKN00GL8043",
+    "police_station": "Kodigehalli",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 45.0,
+    "lat": 13.07115,
+    "lng": 77.58797
+  },
+  {
+    "vehicle_number": "FKN00GL3531",
+    "police_station": "HAL Old Airport",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 49.0,
+    "lat": 12.93364,
+    "lng": 77.69101
+  },
+  {
+    "vehicle_number": "FKN00GL8015",
+    "police_station": "Kodigehalli",
+    "violation_count": 21,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "No Junction",
+    "total_cis_impact": 47.0,
+    "lat": 13.07123,
+    "lng": 77.58803
+  },
+  {
+    "vehicle_number": "FKN00GL18528",
+    "police_station": "Kodigehalli",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 35.0,
+    "lat": 13.07106,
+    "lng": 77.58793
+  },
+  {
+    "vehicle_number": "FKN00GL18794",
+    "police_station": "Upparpet",
+    "violation_count": 21,
+    "vehicle_type": "CAR",
+    "top_location": "BTP044 - Sagar Theatre Junction",
+    "total_cis_impact": 108.0,
+    "lat": 12.9768,
+    "lng": 77.57836
+  },
+  {
+    "vehicle_number": "FKN00GL11028",
+    "police_station": "Byatarayanapura",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP095 - Satellite Bus Stand, Mysore Road",
+    "total_cis_impact": 68.0,
+    "lat": 12.95387,
+    "lng": 77.5436
+  },
+  {
+    "vehicle_number": "FKN00GL17172",
+    "police_station": "Shivajinagar",
+    "violation_count": 21,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 104.0,
+    "lat": 12.98195,
+    "lng": 77.60645
+  },
+  {
+    "vehicle_number": "FKN00GL6353",
+    "police_station": "Shivajinagar",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 88.0,
+    "lat": 12.98127,
+    "lng": 77.59852
+  },
+  {
+    "vehicle_number": "FKN00GL6334",
+    "police_station": "Kodigehalli",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 31.0,
+    "lat": 13.04757,
+    "lng": 77.57636
+  },
+  {
+    "vehicle_number": "FKN00GL12732",
+    "police_station": "Shivajinagar",
+    "violation_count": 21,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 189.0,
+    "lat": 12.98123,
+    "lng": 77.61016
+  },
+  {
+    "vehicle_number": "FKN00GL7910",
+    "police_station": "Upparpet",
+    "violation_count": 21,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP044 - Sagar Theatre Junction",
+    "total_cis_impact": 64.0,
+    "lat": 12.97289,
+    "lng": 77.5789
+  },
+  {
+    "vehicle_number": "FKN00GL0907",
+    "police_station": "HAL Old Airport",
+    "violation_count": 21,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "No Junction",
+    "total_cis_impact": 52.0,
+    "lat": 12.93377,
+    "lng": 77.69084
+  },
+  {
+    "vehicle_number": "FKN00GL6860",
+    "police_station": "Upparpet",
+    "violation_count": 20,
+    "vehicle_type": "CAR",
+    "top_location": "BTP058 - Subbanna Junction",
+    "total_cis_impact": 88.0,
+    "lat": 12.97911,
+    "lng": 77.57802
+  },
+  {
+    "vehicle_number": "FKN00GL0734",
+    "police_station": "Malleshwaram",
+    "violation_count": 20,
+    "vehicle_type": "CAR",
+    "top_location": "No Junction",
+    "total_cis_impact": 84.0,
+    "lat": 13.00615,
+    "lng": 77.57125
+  },
+  {
+    "vehicle_number": "FKN00GL18074",
+    "police_station": "Shivajinagar",
+    "violation_count": 20,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 60.0,
+    "lat": 12.98108,
+    "lng": 77.59845
+  },
+  {
+    "vehicle_number": "FKN00GL1199",
+    "police_station": "Shivajinagar",
+    "violation_count": 20,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP042 - Minsk Square Junction (CTO)",
+    "total_cis_impact": 77.0,
+    "lat": 12.98118,
+    "lng": 77.59846
+  },
+  {
+    "vehicle_number": "FKN00GL7998",
+    "police_station": "Vijayanagara",
+    "violation_count": 20,
+    "vehicle_type": "CAR",
+    "top_location": "BTP016 - 5th Main Road, RPC Layout",
+    "total_cis_impact": 126.0,
+    "lat": 12.96555,
+    "lng": 77.53699
+  },
+  {
+    "vehicle_number": "FKN00GL25402",
+    "police_station": "Shivajinagar",
+    "violation_count": 20,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 135.0,
+    "lat": 12.98134,
+    "lng": 77.60991
+  },
+  {
+    "vehicle_number": "FKN00GL1048",
+    "police_station": "HAL Old Airport",
+    "violation_count": 20,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 36.0,
+    "lat": 12.93403,
+    "lng": 77.69073
+  },
+  {
+    "vehicle_number": "FKN00GL22537",
+    "police_station": "Upparpet",
+    "violation_count": 20,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 98.0,
+    "lat": 12.97726,
+    "lng": 77.57644
+  },
+  {
+    "vehicle_number": "FKN00GL7760",
+    "police_station": "Shivajinagar",
+    "violation_count": 20,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 138.0,
+    "lat": 12.98122,
+    "lng": 77.61025
+  },
+  {
+    "vehicle_number": "FKN00GL1243",
+    "police_station": "Rajajinagar",
+    "violation_count": 20,
+    "vehicle_type": "CAR",
+    "top_location": "BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",
+    "total_cis_impact": 84.0,
+    "lat": 12.99288,
+    "lng": 77.55271
+  },
+  {
+    "vehicle_number": "FKN00GL24467",
+    "police_station": "Kodigehalli",
+    "violation_count": 20,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 40.0,
+    "lat": 13.07131,
+    "lng": 77.58808
+  },
+  {
+    "vehicle_number": "FKN00GL6946",
+    "police_station": "High ground",
+    "violation_count": 20,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP032 - Windsor Circle",
+    "total_cis_impact": 66.0,
+    "lat": 12.99146,
+    "lng": 77.58856
+  },
+  {
+    "vehicle_number": "FKN00GL10449",
+    "police_station": "Upparpet",
+    "violation_count": 20,
+    "vehicle_type": "CAR",
+    "top_location": "BTP058 - Subbanna Junction",
+    "total_cis_impact": 88.0,
+    "lat": 12.97807,
+    "lng": 77.57945
+  },
+  {
+    "vehicle_number": "FKN00GL19006",
+    "police_station": "Vijayanagara",
+    "violation_count": 20,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "BTP020 - Hosahalli Metro Station",
+    "total_cis_impact": 68.0,
+    "lat": 12.9746,
+    "lng": 77.54519
+  },
+  {
+    "vehicle_number": "FKN00GL7586",
+    "police_station": "Shivajinagar",
+    "violation_count": 20,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 114.0,
+    "lat": 12.98121,
+    "lng": 77.60944
+  },
+  {
+    "vehicle_number": "FKN00GL24261",
+    "police_station": "Shivajinagar",
+    "violation_count": 20,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 85.0,
+    "lat": 12.98179,
+    "lng": 77.60991
+  },
+  {
+    "vehicle_number": "FKN00GL2735",
+    "police_station": "HAL Old Airport",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 48.0,
+    "lat": 12.93364,
+    "lng": 77.69085
+  },
+  {
+    "vehicle_number": "FKN00GL4020",
+    "police_station": "Rajajinagar",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP023 - Mahalaxmi Layout Entrance",
+    "total_cis_impact": 74.0,
+    "lat": 13.00817,
+    "lng": 77.54846
+  },
+  {
+    "vehicle_number": "FKN00GL12905",
+    "police_station": "Halasur",
+    "violation_count": 19,
+    "vehicle_type": "MAXI-CAB",
+    "top_location": "No Junction",
+    "total_cis_impact": 75.0,
+    "lat": 12.97387,
+    "lng": 77.62304
+  },
+  {
+    "vehicle_number": "FKN00GL0954",
+    "police_station": "HAL Old Airport",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 65.0,
+    "lat": 12.93356,
+    "lng": 77.69099
+  },
+  {
+    "vehicle_number": "FKN00GL9990",
+    "police_station": "High ground",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP032 - Windsor Circle",
+    "total_cis_impact": 54.0,
+    "lat": 12.99137,
+    "lng": 77.58854
+  },
+  {
+    "vehicle_number": "FKN00GL19014",
+    "police_station": "Upparpet",
+    "violation_count": 19,
+    "vehicle_type": "CAR",
+    "top_location": "BTP058 - Subbanna Junction",
+    "total_cis_impact": 130.0,
+    "lat": 12.97898,
+    "lng": 77.58037
+  },
+  {
+    "vehicle_number": "FKN00GL56080",
+    "police_station": "Shivajinagar",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 82.0,
+    "lat": 12.98113,
+    "lng": 77.60779
+  },
+  {
+    "vehicle_number": "FKN00GL10831",
+    "police_station": "Shivajinagar",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 82.0,
+    "lat": 12.9796,
+    "lng": 77.60711
+  },
+  {
+    "vehicle_number": "FKN00GL18309",
+    "police_station": "Shivajinagar",
+    "violation_count": 19,
+    "vehicle_type": "PASSENGER AUTO",
+    "top_location": "No Junction",
+    "total_cis_impact": 91.5,
+    "lat": 12.98235,
+    "lng": 77.61055
+  },
+  {
+    "vehicle_number": "FKN00GL3018",
+    "police_station": "Vijayanagara",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP020 - Hosahalli Metro Station",
+    "total_cis_impact": 62.0,
+    "lat": 12.97458,
+    "lng": 77.54524
+  },
+  {
+    "vehicle_number": "FKN00GL2993",
+    "police_station": "High ground",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP032 - Windsor Circle",
+    "total_cis_impact": 38.0,
+    "lat": 12.99143,
+    "lng": 77.58853
+  },
+  {
+    "vehicle_number": "FKN00GL9606",
+    "police_station": "Rajajinagar",
+    "violation_count": 19,
+    "vehicle_type": "CAR",
+    "top_location": "BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",
+    "total_cis_impact": 78.0,
+    "lat": 12.99307,
+    "lng": 77.55303
+  },
+  {
+    "vehicle_number": "FKN00GL11463",
+    "police_station": "Upparpet",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 96.0,
+    "lat": 12.97723,
+    "lng": 77.57642
+  },
+  {
+    "vehicle_number": "FKN00GL4480",
+    "police_station": "Kodigehalli",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "No Junction",
+    "total_cis_impact": 39.0,
+    "lat": 13.07117,
+    "lng": 77.58798
+  },
+  {
+    "vehicle_number": "FKN00GL20898",
+    "police_station": "Upparpet",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP040 - Elite Junction",
+    "total_cis_impact": 72.0,
+    "lat": 12.9753,
+    "lng": 77.57574
+  },
+  {
+    "vehicle_number": "FKN00GL20170",
+    "police_station": "Rajajinagar",
+    "violation_count": 19,
+    "vehicle_type": "LGV",
+    "top_location": "No Junction",
+    "total_cis_impact": 213.0,
+    "lat": 13.00769,
+    "lng": 77.52678
+  },
+  {
+    "vehicle_number": "FKN00GL33465",
+    "police_station": "Upparpet",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP058 - Subbanna Junction",
+    "total_cis_impact": 70.0,
+    "lat": 12.97897,
+    "lng": 77.58074
+  },
+  {
+    "vehicle_number": "FKN00GL32651",
+    "police_station": "Shivajinagar",
+    "violation_count": 19,
+    "vehicle_type": "SCOOTER",
+    "top_location": "BTP051 - Safina Plaza Junction",
+    "total_cis_impact": 134.0,
+    "lat": 12.98184,
+    "lng": 77.60646
+  },
+  {
+    "vehicle_number": "FKN00GL3832",
+    "police_station": "Jalahalli",
+    "violation_count": 19,
+    "vehicle_type": "MOTOR CYCLE",
+    "top_location": "No Junction",
+    "total_cis_impact": 29.0,
+    "lat": 13.05069,
+    "lng": 77.52599
+  }
+]

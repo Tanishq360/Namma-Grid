@@ -1,0 +1,32 @@
+# Large Datasets (GitHub has a strict 100MB file limit)
+*.csv
+*.xlsx
+*.xlsx.metadata
+
+# Pre-processed Parquet (If you want to keep data clean, though 8MB parquet is allowed)
+# processed_violations.parquet
+
+# Python Caches & Environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE / Operating System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# System generated or task folders
+.system_generated/
+.tempmediaStorage/
+.agents/
+.gemini/

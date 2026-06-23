@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nammo Grid — Bengaluru Parking Congestion Intelligence</title>
+    <meta name="description" content="AI-driven parking intelligence platform for Bengaluru Traffic Police. Detects illegal parking hotspots and quantifies their impact on traffic flow.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Leaflet Heat -->
+    <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+    <!-- App Styles -->
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+    <!-- SVG SPRITE DEFS (Minimalist Outline Vector Icons) -->
+    <svg style="display:none;">
+        <defs>
+            <symbol id="icon-logo" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                <circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="12" r="2" fill="currentColor"/>
+            </symbol>
+            <symbol id="icon-layers" viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+            <symbol id="icon-dispatch" viewBox="0 0 24 24">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9zM13.73 21a2 2 0 0 1-3.46 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+            <symbol id="icon-offenders" viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="12" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+            </symbol>
+            <symbol id="icon-forecast" viewBox="0 0 24 24">
+                <path d="M23 6l-9.5 9.5-5-5L1 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="17 6 23 6 23 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+            <symbol id="icon-stations" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+            <symbol id="icon-ai" viewBox="0 0 24 24">
+                <rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </symbol>
+            <symbol id="icon-info" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <line x1="12" y1="16" x2="12" y2="11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="12" cy="8.2" r="0.8" fill="currentColor"/>
+            </symbol>
+            <symbol id="icon-play" viewBox="0 0 24 24">
+                <polygon points="6 3 20 12 6 21 6 3" fill="currentColor"/>
+            </symbol>
+            <symbol id="icon-pause" viewBox="0 0 24 24">
+                <rect x="5" y="4" width="4" height="16" fill="currentColor" rx="1"/>
+                <rect x="15" y="4" width="4" height="16" fill="currentColor" rx="1"/>
+            </symbol>
+            <symbol id="icon-close" viewBox="0 0 24 24">
+                <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </symbol>
+            <symbol id="icon-chevron-left" viewBox="0 0 24 24">
+                <polyline points="15 18 9 12 15 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+            <symbol id="icon-chevron-right" viewBox="0 0 24 24">
+                <polyline points="9 18 15 12 9 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+            <symbol id="icon-tour" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- ============================================ -->
+    <!-- SLIM LEFT SIDEBAR                            -->
+    <!-- ============================================ -->
+    <aside id="sidebar">
+        <div class="sidebar-top">
+            <div class="logo" title="Nammo Grid Console">
+                <svg class="icon logo-icon"><use href="#icon-logo"/></svg>
+                <div class="logo-dot"></div>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+            <button class="menu-btn active" data-tab="layers" title="Layers & Filters">
+                <svg class="icon"><use href="#icon-layers"/></svg>
+                <span class="tooltip">Layers & Filters</span>
+            </button>
+            <button class="menu-btn" data-tab="dispatch" title="Dispatch Queue">
+                <svg class="icon"><use href="#icon-dispatch"/></svg>
+                <span class="tooltip">Dispatch Queue</span>
+            </button>
+            <button class="menu-btn" data-tab="offenders" title="Offender Blacklist">
+                <svg class="icon"><use href="#icon-offenders"/></svg>
+                <span class="tooltip">Offenders Hitlist</span>
+            </button>
+            <button class="menu-btn" data-tab="forecast" title="Congestion Forecast">
+                <svg class="icon"><use href="#icon-forecast"/></svg>
+                <span class="tooltip">Predictive Forecast</span>
+            </button>
+            <button class="menu-btn" data-tab="stations" title="Station scorecards">
+                <svg class="icon"><use href="#icon-stations"/></svg>
+                <span class="tooltip">Station Scorecards</span>
+            </button>
+            <button class="menu-btn" data-tab="ai" title="AI pre-filter stats">
+                <svg class="icon"><use href="#icon-ai"/></svg>
+                <span class="tooltip">AI Pre-Filter</span>
+            </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button class="menu-btn" id="btnTour" title="Start Guided Tour">
+                <svg class="icon"><use href="#icon-tour"/></svg>
+                <span class="tooltip">Start Guided Tour</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ============================================ -->
+    <!-- COLLAPSIBLE ACTIVE PANEL CONTAINER          -->
+    <!-- ============================================ -->
+    <div id="panel-container">
+        <button id="btnPanelToggle" class="panel-toggle-btn" title="Collapse Panel">
+            <svg class="icon"><use href="#icon-chevron-left"/></svg>
+        </button>
+
+        <!-- LAYERS & FILTERS -->
+        <div class="panel-section active" id="panel-layers">
+            <div class="panel-header">
+                <h3>Layers & Filters</h3>
+                <p class="panel-desc">Configure dashboard visualizations and time filters.</p>
+            </div>
+
+            <div class="control-group">
+                <h4 class="group-title">Map Layers</h4>
+                <label class="custom-checkbox">
+                    <input type="checkbox" id="layerHeatmap" checked>
+                    <span class="checkmark"></span>
+                    <span class="checkbox-text">Violations Heatmap</span>
+                    <span class="info-btn" data-info="layer-heatmap"><svg class="icon-info"><use href="#icon-info"/></svg></span>
+                </label>
+                <label class="custom-checkbox">
+                    <input type="checkbox" id="layerZones" checked>
+                    <span class="checkmark"></span>
+                    <span class="checkbox-text">Station Zones</span>
+                    <span class="info-btn" data-info="layer-zones"><svg class="icon-info"><use href="#icon-info"/></svg></span>
+                </label>
+                <label class="custom-checkbox">
+                    <input type="checkbox" id="layerCameras">
+                    <span class="checkmark"></span>
+                    <span class="checkbox-text">Camera Placements</span>
+                    <span class="info-btn" data-info="layer-cameras"><svg class="icon-info"><use href="#icon-info"/></svg></span>
+                </label>
+                <label class="custom-checkbox">
+                    <input type="checkbox" id="layerRoute">
+                    <span class="checkmark"></span>
+                    <span class="checkbox-text">Patrol Route</span>
+                    <span class="info-btn" data-info="layer-route"><svg class="icon-info"><use href="#icon-info"/></svg></span>
+                </label>
+            </div>
+
+            <div class="control-group">
+                <h4 class="group-title">Time Range</h4>
+                <div class="range-display">
+                    <span id="hourMinLabel">12 AM</span>
+                    <span class="range-divider"></span>
+                    <span id="hourMaxLabel">11 PM</span>
+                </div>
+                <div class="dual-range">
+                    <input type="range" id="hourMin" min="0" max="23" value="0" class="range-input">
+                    <input type="range" id="hourMax" min="0" max="23" value="23" class="range-input">
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h4 class="group-title">Time-Lapse Animation</h4>
+                <div class="timelapse-controls">
+                    <button class="btn-timelapse" id="btnTimelapse" title="Play time-lapse animation">
+                        <svg id="timelapseIcon" class="icon"><use href="#icon-play"/></svg>
+                    </button>
+                    <div class="timelapse-info">
+                        <span class="timelapse-clock" id="timelapseClock">—</span>
+                        <span class="timelapse-sub">Hour Cycle</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h4 class="group-title">What-If Simulator</h4>
+                <button class="btn-whatif" id="btnWhatIf">
+                    Simulate: Remove Top 10 Offenders
+                </button>
+                <div class="whatif-result" id="whatifResult" style="display:none;"></div>
+            </div>
+
+            <div class="control-group">
+                <button class="btn-livedemo" id="btnLiveDemo">
+                    <span class="pulse-dot"></span>
+                    <span>Simulate Live Feed</span>
+                    <span class="info-btn" data-info="livefeed" style="margin-left: auto;"><svg class="icon-info"><use href="#icon-info"/></svg></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- DISPATCH QUEUE -->
+        <div class="panel-section" id="panel-dispatch">
+            <div class="panel-header">
+                <h3>Dispatch Queue</h3>
+                <p class="panel-desc">Ranked by aggregate Congestion Impact Score. Click to center map.</p>
+            </div>
+            <div class="dispatch-list" id="dispatchList"></div>
+        </div>
+
+        <!-- HABITUAL OFFENDERS -->
+        <div class="panel-section" id="panel-offenders">
+            <div class="panel-header">
+                <h3>Habitual Offenders</h3>
+                <p class="panel-desc">Vehicles with 5+ repeat violations at a single junction.</p>
+            </div>
+            <div class="offender-list" id="offenderGrid"></div>
+        </div>
+
+        <!-- FORECAST -->
+        <div class="panel-section" id="panel-forecast">
+            <div class="panel-header">
+                <h3>Congestion Forecast</h3>
+                <p class="panel-desc">7-day predictive violation volume forecast corrected for schedule bias.</p>
+            </div>
+            <div class="chart-container">
+                <canvas id="forecastChart"></canvas>
+            </div>
+        </div>
+
+        <!-- STATION INTEL -->
+        <div class="panel-section" id="panel-stations">
+            <div class="panel-header">
+                <h3>Station scorecards</h3>
+                <p class="panel-desc">Performance ratings based on approval rate, active hours, and bias index.</p>
+            </div>
+            <div class="station-list" id="stationGrid"></div>
+        </div>
+
+        <!-- AI FILTER -->
+        <div class="panel-section" id="panel-ai">
+            <div class="panel-header">
+                <h3>AI Pre-Filter Stats</h3>
+                <p class="panel-desc">ML pre-screening performance metrics and time savings.</p>
+            </div>
+            <div class="ai-stats" id="aiStats"></div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- MAP WORKSPACE AREA                           -->
+    <!-- ============================================ -->
+    <main id="map-workspace">
+        <!-- Floating KPIs bar -->
+        <div id="kpi-container">
+            <div class="kpi-card" id="kpiViolations">
+                <span class="kpi-label">Violations Logged <span class="info-btn" data-info="kpi-violations"><svg class="icon-info"><use href="#icon-info"/></svg></span></span>
+                <span class="kpi-value">—</span>
+            </div>
+            <div class="kpi-card" id="kpiCost">
+                <span class="kpi-label">Congestion Cost <span class="info-btn" data-info="kpi-cost"><svg class="icon-info"><use href="#icon-info"/></svg></span></span>
+                <span class="kpi-value cost-value">—</span>
+            </div>
+            <div class="kpi-card" id="kpiHotspots">
+                <span class="kpi-label">High Impact Zones <span class="info-btn" data-info="kpi-hotspots"><svg class="icon-info"><use href="#icon-info"/></svg></span></span>
+                <span class="kpi-value">—</span>
+            </div>
+            <div class="kpi-card" id="kpiOffenders">
+                <span class="kpi-label">Habitual Offenders <span class="info-btn" data-info="kpi-offenders"><svg class="icon-info"><use href="#icon-info"/></svg></span></span>
+                <span class="kpi-value">—</span>
+            </div>
+        </div>
+
+        <!-- Floating Bias Lens Toggle (top right over map) -->
+        <div class="bias-lens-floating" id="biasLens">
+            <div class="lens-text">
+                <span class="lens-label" id="lensLabel">Raw Detections</span>
+                <span class="lens-sub">Patrol schedule correction</span>
+            </div>
+            <span class="info-btn" data-info="biaslens"><svg class="icon-info"><use href="#icon-info"/></svg></span>
+            <label class="toggle-switch">
+                <input type="checkbox" id="biasToggle">
+                <span class="toggle-slider"></span>
+            </label>
+        </div>
+
+        <!-- The Map Container -->
+        <div id="map"></div>
+
+        <!-- Time-lapse Clock HUD Overlay -->
+        <div class="clock-overlay" id="clockOverlay" style="display:none;">
+            <span class="clock-time" id="clockTime">12:00 AM</span>
+        </div>
+
+        <!-- Live Simulation Active Banner -->
+        <div class="live-indicator" id="liveIndicator" style="display:none;">
+            <span class="live-dot"></span>
+            <span>LIVE INCIDENT STREAM</span>
+        </div>
+    </main>
+
+    <!-- ============================================ -->
+    <!-- FLOATING ZONE DETAILS CARD                   -->
+    <!-- ============================================ -->
+    <div class="zone-info-card" id="zoneInfoCard" style="display:none;">
+        <button class="zone-info-close" id="btnZoneInfoClose">
+            <svg class="icon"><use href="#icon-close"/></svg>
+        </button>
+        <div class="zone-info-header">
+            <h3 id="zoneInfoName">Police Station</h3>
+            <span class="zone-info-badge" id="zoneInfoStatus">High Severity</span>
+        </div>
+        <div class="zone-info-grid">
+            <div class="zone-stat">
+                <span class="val" id="zoneViolations">—</span>
+                <span class="lbl">Violations</span>
+            </div>
+            <div class="zone-stat">
+                <span class="val" id="zoneCIS">—</span>
+                <span class="lbl">CIS Score</span>
+            </div>
+            <div class="zone-stat">
+                <span class="val" id="zoneCost">—</span>
+                <span class="lbl">Est. Cost</span>
+            </div>
+        </div>
+        <div class="zone-info-details">
+            <div class="detail-row">
+                <span>Accuracy Approval Rate</span>
+                <strong id="zoneAccuracy">—</strong>
+            </div>
+            <div class="detail-row">
+                <span>Patrol Coverage Hours</span>
+                <strong id="zoneHours">—</strong>
+            </div>
+            <div class="detail-row">
+                <span>Exposure Bias Index</span>
+                <strong id="zoneBias">—</strong>
+            </div>
+            <div class="detail-row">
+                <span>Top Zone Offender</span>
+                <strong id="zoneTopOffender" class="monospace">—</strong>
+            </div>
+        </div>
+
+        <!-- Sector Insights -->
+        <div class="zone-info-insights">
+            <h4 class="zone-section-title">Sector Insights</h4>
+            <div class="detail-row">
+                <span>Peak Traffic Hours</span>
+                <strong id="zonePeakHour">—</strong>
+            </div>
+            <div class="detail-row" style="border-bottom: none; padding-bottom: 0;">
+                <span>Primary Violation Type</span>
+                <strong id="zoneTopTag">—</strong>
+            </div>
+        </div>
+
+        <!-- Hotspot Junctions List -->
+        <div class="zone-info-hotspots">
+            <h4 class="zone-section-title">Primary Hotspots</h4>
+            <div id="zoneHotspotList" class="zone-hotspot-list"></div>
+        </div>
+
+        <button class="btn-zone-action" id="btnZoneAction">Deploy Patrol Route</button>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- TOUR OVERLAY                                 -->
+    <!-- ============================================ -->
+    <div class="tour-overlay" id="tourOverlay" style="display:none;">
+        <div class="tour-content">
+            <div class="tour-header">
+                <span class="tour-step" id="tourStep">1/8</span>
+                <button class="tour-skip" id="tourSkip">
+                    <svg class="icon"><use href="#icon-close"/></svg>
+                </button>
+            </div>
+            <p class="tour-text" id="tourText"></p>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- GLASSMORPHIC EDUCATIONAL MODAL               -->
+    <!-- ============================================ -->
+    <div class="info-modal" id="infoModal" style="display:none;">
+        <div class="info-modal-content">
+            <button class="btn-close-modal-x" id="btnCloseModalX">
+                <svg class="icon"><use href="#icon-close"/></svg>
+            </button>
+            <h3 id="infoModalTitle">Feature Explanation</h3>
+            <div id="infoModalBody"></div>
+            <button class="btn-close-modal" id="btnCloseModal">Got it</button>
+        </div>
+    </div>
+
+    <!-- App Logic -->
+    <script src="/static/app.js"></script>
+</body>
+</html>
